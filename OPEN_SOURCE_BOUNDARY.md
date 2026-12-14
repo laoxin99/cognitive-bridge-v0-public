@@ -56,9 +56,4 @@ no autonomous final-goal setting
 
 ## 许可证与复用政策
 
-```text
-本候选包当前未包含 LICENSE 文件。
-在所有者明确选择许可证之前，不授予源码复用、修改、再发布或商业使用许可。
-正式发布前必须由所有者选择已批准的许可证，或明确标注 NO LICENSE / ALL RIGHTS RESERVED。
-“公开查看”不等于“开源授权”。
-```
+公开离线演示的指定代码、示例、测试样例和测试文件采用 [MIT 许可证](LICENSE)，具体文件以[许可范围](LICENSE-SCOPE.md)为准。研究报告及其他仓库内容不在本次 MIT 授权范围内。

@@ -2,6 +2,10 @@
 
 > LLM 打开可能，元力智脑校准方向。
 
+## License
+
+CognitiveBridge-v0's selected public offline demo files are available under the [MIT License](LICENSE). The code, examples, test fixtures, and tests covered by this grant are enumerated in [License Scope](LICENSE-SCOPE.md).
+
 ## 30 秒看懂
 
 这是一个固定的离线机制演示：当一条候选路径在反馈中暴露证据缺口时，机制层如何标记原路径偏离，在既定目标和边界内重新选择另一条路径，并再次完成验收。
